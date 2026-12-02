@@ -1,0 +1,54 @@
+{
+  "name": "osv-supply-chain-vulnerabilities-mcp",
+  "version": "1.0.0",
+  "description": "Live open-source supply chain vulnerability intelligence from Google OSV.dev across npm, PyPI, Go, crates.io, Maven, NuGet, and git commits. Hosted keyless MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/osv-supply-chain-vulnerabilities-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp"
+  },
+  "homepage": "https://mcpstamp.com/free-servers/osv-supply-chain-vulnerabilities-mcp/",
+  "bin": {
+    "osv-supply-chain-vulnerabilities-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "osv",
+    "supply-chain",
+    "sbom",
+    "vulnerabilities",
+    "appsec",
+    "devsecops",
+    "cloudflare-workers"
+  ]
+}
