@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/osv-supply-chain-vulnerabilities-mcp",
   "title": "OSV.dev Open-Source Supply Chain Vulnerabilities MCP",
   "description": "Live Google OSV.dev open-source supply chain vulnerability intelligence for AppSec and SBOM triage.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://mcpstamp.com/free-servers/osv-supply-chain-vulnerabilities-mcp/",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/osv-supply-chain-vulnerabilities-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
